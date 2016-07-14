@@ -1,2 +1,3 @@
-Welcome to the summary wiki!
+该wiki用来写一些个人总结和学习记录
+
 [java](java)

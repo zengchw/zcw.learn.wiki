@@ -1,22 +1,10 @@
- 发现 帮助 建议 企业服务 new 
-搜索项目...
-  Df67585338bc9aada0a2edca10e242aa?s=40&d=mm
- 曾超伟 / summaryRecommend_gray   捐赠  Unwatch 1  Star 0  Fork 0
-代码	Issues 0	Pull Requests 0	附件 0	Wiki 2	Pages	统计	质量分析	代码演示	管理
-主页 页面  Git 访问  新页面
-编辑页面 页面历史  编辑  删除 克隆地址
-}
-
-java
- 
-
 1. Java历史
 
     Sun -> Stanford University Network -> 斯坦福大学校园网
 
 2. Java环境变量配置
 
-    ` windows
+    - windows
 
     JAVA_HOME -> C:\Program Files\Java\jdk1.7.0_15
 
@@ -24,7 +12,7 @@ java
 
     CLASSPATH -> .;%JAVA_HOME%\lib;%JAVA_HOME%\lib\tools.jar
 
-    ` linux
+    - linux
 
     测试：java -version
 
@@ -364,16 +352,3 @@ java
 
 
 java容器作用：提供统一的。。。安全机制
-
-
-
-
-
-
-
-
-
-提交说明(可选)
- 保存
-© OSChina.NET 使用条款 隐私 联系我们 APP下载 QQ交流群: 515965326 切换至手机版  简 体 / 繁 體 / English 本站带宽由 51idc 提供
-

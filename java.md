@@ -4,15 +4,15 @@
 
 2. Java环境变量配置
 
-    - windows
+    * windows
 
     JAVA_HOME -> C:\Program Files\Java\jdk1.7.0_15
+
     PATH -> %JAVA_HOME%\bin;%JAVA_HOME%\jre\bin
 
     CLASSPATH -> .;%JAVA_HOME%\lib;%JAVA_HOME%\lib\tools.jar
 
     - linux
-
     测试：java -version
 
 3. Java基本概念

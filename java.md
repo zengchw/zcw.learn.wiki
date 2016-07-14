@@ -4,7 +4,7 @@
 
 2. Java环境变量配置
 
-    * windows
+    - windows
 
     JAVA_HOME -> C:\Program Files\Java\jdk1.7.0_15
 
@@ -13,6 +13,7 @@
     CLASSPATH -> .;%JAVA_HOME%\lib;%JAVA_HOME%\lib\tools.jar
 
     - linux
+
     测试：java -version
 
 3. Java基本概念
@@ -25,44 +26,45 @@
 
     - 数据类型
 
-    1. 基本数据类型
-    1. 引用数据类型
+        1. 基本数据类型
+        1. 引用数据类型
 
     - 变量的命名规范
-    1. 变量名以_字母、下划线、美元符_开头 
-    1. 后面跟_字母、下划线、美元符或者数字_
-    1. Java变量名_没有长度限制_
-    1. Java变量名对_大小写敏感_
+        1. 变量名以_字母、下划线、美元符_开头 
+        1. 后面跟_字母、下划线、美元符或者数字_
+        1. Java变量名_没有长度限制_
+        1. Java变量名对_大小写敏感_
 
     - 驼峰命名法
 
-    1. 变量名应该用有意义的英文单词
-    1. 变量名如果只有一个单词，则所有字母小写
-    1. 变量名如果由多个英文单词组成，则从第二个单词开始首字母大写
+        1. 变量名应该用有意义的英文单词
+        1. 变量名如果只有一个单词，则所有字母小写
+        1. 变量名如果由多个英文单词组成，则从第二个单词开始首字母大写
 
 1. Java的基本数据类型
 
     1. boolean类型，只有两种取值，true和false。（不能用0和非0）
     1. 字符型变量，char。
 
-    -- ASCII -> American Standard Code for Information Interchange
+        _ASCII -> American Standard Code for Information Interchange_
     1. 计算机中，所有数据都需要使用二进制数字表示
     1. 类似于a.b.c之类的字母无法直接用二进制表示
     1. 所以就将所有常见的符号进行编号。标准ASCII码使用8位2进制数来表示字符
 
-    -- Unicode字符集
-    Unicode为每种语言的每个字符设定了统一并且唯一的二进制码
-    1. Unicode满足了跨语言文本转换和处理的需求
-    1. Unicode在互联网当中扮演着非常重要的角色
-    1. Unicode使用0~0x10FFFF来表示字符
-    1. 最多允许1114112个字符
-    PS：Unicode编码，一个中文字符和一个英文字符所占空间一样    
-    ```java
+    - Unicode字符集
+        Unicode为每种语言的每个字符设定了统一并且唯一的二进制码
+        1. Unicode满足了跨语言文本转换和处理的需求
+        1. Unicode在互联网当中扮演着非常重要的角色
+        1. Unicode使用0~0x10FFFF来表示字符
+        1. 最多允许1114112个字符
+            _PS：Unicode编码，一个中文字符和一个英文字符所占空间一样_
+        ```java
         char c = '中' ;
-    ```
+        ```
 		
     1. 数值型变量
 	- 整型
+
 		byte		1字节
 		short		2字节
 		int			4字节
@@ -71,11 +73,13 @@
 		b.声明long型变量要后加l或L
 			eg：long l = 123L ;
 	- 浮点型
+
 		float		4字节		-3.403E38 ~ 3.403E38
 		double		8字节		-1.798E308 ~ 1.798E308
 
 1. 练习1
-	- 整数默认int，小数默认double	
+	- 整数默认int，小数默认double
+
 	eg：float f = 1.1 ;
 		float f = 1.1f;
 	- short、byte类型例外，在不超范围的情况下可以直接将数字赋值

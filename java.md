@@ -1,3 +1,5 @@
+这个wiki从原来的txt复制过来的，有点乱
+
 1. Java历史
 
     Sun -> Stanford University Network -> 斯坦福大学校园网

@@ -6,4 +6,4 @@
     1. 编辑网络
 
     1. 强迫症选项
-       [网卡名字修改](http://www.linuxidc.com/Linux/2015-09/123396.htm)
+        [网卡名字修改](http://www.linuxidc.com/Linux/2015-09/123396.htm)

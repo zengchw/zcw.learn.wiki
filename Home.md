@@ -4,3 +4,4 @@
 
 #### [Linux](Linux)
 - [jenkins安装及使用](jenkins)
+- [zentao禅道的安装](zentao)

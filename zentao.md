@@ -1,6 +1,5 @@
 ####禅道的安装
-1. 下载
-    [下载地址](http://www.zentao.net/download.html)
+1. [下载](http://www.zentao.net/download.html)
 2. 安装
     linux一键安装包内置了apache, php, mysql这些应用程序，只需要下载解压缩即可运行禅道。
     - 将安装包解压到/opt目录下，注意文件权限和所属者。必须解压到此处。

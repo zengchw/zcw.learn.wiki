@@ -5,3 +5,11 @@
 #### [Linux](Linux)
 - [jenkins安装及使用](jenkins)
 - [zentao禅道的安装](zentao)
+
+#### [mysql](mysql)
+
+#### [mongodb](mongodb)
+
+#### [c语言](c)
+
+#### [python](python)

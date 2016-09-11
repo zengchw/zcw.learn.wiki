@@ -22,3 +22,46 @@
 1. 强迫症选项
 
     [网卡名字修改](http://www.linuxidc.com/Linux/2015-09/123396.htm)
+
+1. 文本编辑器安装
+
+    ```
+    # Atom by github
+    sudo add-apt-repository ppa:webupd8team/atom
+    sudo apt-get update
+    sudo apt-get install atom
+    ```
+
+    ```
+    # sublime text 3
+    sudo add-apt-repository ppa:webupd8team/sublime-text-3
+    sudo apt-get update
+    sudo apt-get install sublime-text-installer
+    # 无法输入中文解决方案
+        git clone https://github.com/lyfeyaj/sublime-text-imfix.git
+        cd ~/sublime-text-imfix
+        sudo cp ./lib/libsublime-imfix.so /opt/sublime_text/
+        sudo cp ./src/subl /usr/bin/
+        输入：LD_PRELOAD=./libsublime-imfix.so subl，应该就可以输入中文了，还是太麻烦了，换成脚本，按下面方法创建桌面图标
+
+        #!/bin/bash
+        LD_PRELOAD=/opt/sublime_text/libsublime-imfix.so subl
+    ```
+
+1. 桌面图标
+
+    ```
+    #复制已有应用的图标
+    ll /usr/share/applications/*.desktop
+    cp /usr/share/applications/firefox.desktop ~/Desktop
+
+    #自定义图标
+    vi ~/Desktop/xxx
+        [Desktop Entry]
+        Name=Robomongo
+        Icon=/opt/sublime_text/Icon/48x48/sublime-text.png
+        Exec=/home/zcw/shell/sublime_start.sh
+        StartupNotify=true
+        Terminal=false
+        Type=Application
+    ```

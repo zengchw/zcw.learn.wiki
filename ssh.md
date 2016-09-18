@@ -4,7 +4,7 @@
     ssh-keygen -t rsa -f ~/.ssh/id_rsa_github  -C "zcw1994@live.com"
 ```
 
-# 使用多密钥
+# 使用多密钥1
 * 编辑~/.ssh/config文件，文件参内容如下 
 ```
     Host github
@@ -13,7 +13,7 @@
     User zcw
 ```
 
-# git for windows使用多密钥
+# 使用多密钥2
 * 查看系统ssh-key代理,执行如下命令
 ```
     $ ssh-add -l

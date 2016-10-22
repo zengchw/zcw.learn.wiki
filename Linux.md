@@ -65,3 +65,7 @@
         Terminal=false
         Type=Application
     ```
+
+1. 开机自启
+
+    ubuntu开机会自动执行/usr/rc.local中的脚本

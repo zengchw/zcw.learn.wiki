@@ -16,6 +16,10 @@
 
 #### [python](python)
 
+#### vm
+- [docker](docker)
+- [vm ware](vmware)
+
 # TODO
 - svn仓库搭建使用
 - vpn + xx-net非局域网代理，xx-net添加认证

@@ -19,6 +19,7 @@
 #### vm
 - [docker](docker)
 - [vm ware](vmware)
+- [kvm](kvm)
 
 # TODO
 - svn仓库搭建使用

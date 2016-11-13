@@ -16,7 +16,7 @@
 
 #### [python](python)
 
-#### vm
+#### [虚拟化](virtual)
 - [docker](docker)
 - [vm ware](vmware)
 - [kvm](kvm)

@@ -2,6 +2,12 @@
 1. [下载](https://www.centos.org/download/)
     - 最小安装，需要设置网卡，安装过程不累赘，网卡最好设置NAT的
 
+1. 修改主机名  
+    ```
+    hostname <hostname>                        #临时修改
+    hostnamectl set-hostname <hostname>        #永久修改
+    ```
+
 1. 编辑网络
 
     ```

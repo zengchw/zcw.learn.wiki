@@ -95,6 +95,10 @@
     ```
     cat test.tar | sudo docker import - test/ubuntu:v1.0
     ```
+- 重命名
+    ```
+    docker rename oldName newName
+    ```
 
 ### 仓库
     TODO

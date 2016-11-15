@@ -8,6 +8,12 @@
     hostnamectl set-hostname <hostname>        #永久修改
     ```
 
+1. 修改用户所在组
+    ```
+    usermod  -g  组名  用户名                               #是修改用户的所在组，是覆盖性的
+    usermod -G 组名，组名，组名.....+空格+用户名               #添加多个组
+    ```
+
 1. 编辑网络
 
     ```

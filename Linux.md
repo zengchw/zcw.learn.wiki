@@ -81,3 +81,7 @@
 1. 开机自启
 
     ubuntu开机会自动执行/usr/rc.local中的脚本
+
+1. lubuntu搜狗黑框处理
+    sudo apt-get install xcompmgr
+    [参考](http://forum.ubuntu.org.cn/viewtopic.php?f=39&p=3107230)

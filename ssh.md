@@ -7,7 +7,7 @@
 # 使用多密钥1
 * 编辑~/.ssh/config文件，文件参内容如下 
 ```
-    Host github
+    Host github.com
     Hostname github.com
     IdentityFile ~/.ssh/id_rsa_github
     User zcw

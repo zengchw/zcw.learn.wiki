@@ -80,8 +80,18 @@
 
 1. 开机自启
 
-    ubuntu开机会自动执行/usr/rc.local中的脚本
+    ubuntu开机会自动执行/etc/rc.local中的脚本
 
 1. lubuntu搜狗黑框处理
     sudo apt-get install xcompmgr
     [参考](http://forum.ubuntu.org.cn/viewtopic.php?f=39&p=3107230)
+
+1. hyper-v安装ubuntu，分辨率设置
+
+    ```
+    vi /etc/default/grub
+    找到包含"GRUB_CMDLINE_LINUX_DEFAULT"的一行
+    改为GRUB_CMDLINE_LINUX_DEFAULT="quiet splash video=hyperv_fb:1366x768"
+    sudo update-grub
+    reboot
+    ```

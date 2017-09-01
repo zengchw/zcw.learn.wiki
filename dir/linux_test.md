@@ -24,7 +24,9 @@
     用于查找一个命令的路径
 
 
+![img/test.jpg](img/test.jpg)
 
+![img/test.jpg](../img/test.jpg)
 
 
 [参考资料](http://www.92csz.com/study/linux/)
